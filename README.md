@@ -1,3 +1,33 @@
+<div align="center">
+
+# NEXO · نِكسو
+
+**Learn safer online choices through play.**
+
+A screenshot-led showcase of an Egyptian Arabic 3D digital-safety game: children practise spotting deceptive messages, protecting passwords and seeking trusted adult help.
+
+[Game repository](https://github.com/moatazsmohamed/nexo-game)
+
+</div>
+
+---
+
+### Product snapshot
+
+| Experience | What this edition contains |
+| --- | --- |
+| **Experience** | Visual world selection and guided islands |
+| **Learn** | Choice-based scenario with feedback |
+| **Privacy** | Nickname-first design, not real child data |
+
+**Technology:** Showcase of Three.js · TypeScript · Vite game
+
+**Visual identity:** The existing in-game visual gallery is the source of truth for the brand.
+
+**Scope & status:** Showcase-only repository; gameplay screenshots and explanatory documentation, not runnable game source.
+
+---
+
 <div dir="rtl" align="right">
 
 # NEXO · نِكسو
