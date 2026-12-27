@@ -50,3 +50,7 @@
 > Source code stays private. This repository holds the description and real in-game screenshots only.
 >
 > الكود الأصلي خاص. المستودع ده فيه الشرح واللقطات بس.
+
+## Explore the implementation
+
+The [NEXO game repository](https://github.com/moatazsmohamed/nexo-game) contains the code and run instructions. Use its [Actions history](https://github.com/moatazsmohamed/nexo-game/actions) for current build/check evidence. This gallery is a showcase; it does not grant reuse rights to artwork or other game assets.
